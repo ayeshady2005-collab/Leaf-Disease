@@ -1,0 +1,8 @@
+,SVM+HOG,MobileNetV2
+Accuracy,0.9458,0.9845
+Precision (macro),0.9631,0.9829
+Recall (macro),0.8752,0.9828
+F1-score (macro),0.9095,0.9827
+Training time (s),5.8126,670.7989
+Inference (ms/image),4.4001,19.847
+Model size (MB),24.7608,9.6733
